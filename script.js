@@ -20,7 +20,6 @@ document.addEventListener('DOMContentLoaded', () => {
     noResultsMsg.style.cssText = "text-align: center; color: #718096; font-size: 16px; margin: 30px 0; display: none; font-weight: 500;";
     clubsContainer.appendChild(noResultsMsg);
 
-    // Search Logic Function
     function performSearch() {
         const searchTerm = searchInput.value.toLowerCase().trim();
         let visibleCount = 0;
@@ -29,9 +28,11 @@ document.addEventListener('DOMContentLoaded', () => {
         clearBtn.style.display = searchTerm ? 'block' : 'none';
 
         clubCards.forEach(card => {
-            const cardText = card.textContent.toLowerCase();
-            const cardClasses = card.className.toLowerCase();
-            const isMatch = cardText.includes(searchTerm) || cardClasses.includes(searchTerm);
+            const clubName = (card.dataset.name || '').toLowerCase();
+            const clubId = (card.dataset.id || '').toLowerCase();
+
+            // Checks ONLY the name and ID/category, completely ignoring CSS
+            const isMatch = clubName.includes(searchTerm) || clubId.includes(searchTerm);
 
             if (isMatch) {
                 card.style.display = '';
@@ -44,7 +45,6 @@ document.addEventListener('DOMContentLoaded', () => {
         // Toggle "No Results" message
         noResultsMsg.style.display = (visibleCount === 0) ? 'block' : 'none';
     }
-
     // Event Listeners
     searchInput.addEventListener('input', performSearch);
 
