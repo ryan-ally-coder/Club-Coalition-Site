@@ -68,36 +68,59 @@ h1, p {
     height: 24px;
 }
 
-/* Infinite Marquee Carousel */
+/* Infinite Marquee Carousel Container */
 .carousel-container {
-    display: flex;
-    overflow: hidden;
     width: 80%;
     margin: 30px auto;
     border: 1px solid #000000;
     border-radius: 100px;
+    overflow: hidden; /* Hides the overflow so it stays inside the 80% box */
+    background-color: #7f7b7b;
 }
 
 .logo-container {
     display: flex;
-    justify-content: space-around;
-    align-items: center;
+    width: max-content;
     background-color: #7f7b7b;
     padding: 15px 0;
-    min-width: 100%;
-    flex-shrink: 0;
-    animation: marqueeScroll 15s linear infinite;
+    animation: marqueeScroll 18s linear infinite;
 }
 
-.logo {
-    width: 60px;
-    height: 60px;
+.marquee-group {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding-right: 30px;
+    flex-shrink: 0;
+}
+
+.scrolling-logo {
+    width: 40px;
+    height: 40px;
     object-fit: contain;
 }
 
+.banner-text {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1a202c;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.banner-text span {
+    color: #e53e3e;
+}
+
 @keyframes marqueeScroll {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(-100%); }
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
 }
 
 /* Club Directory - 3 Cards Per Row Grid */
@@ -113,6 +136,7 @@ h1, p {
 }
 
 .club-card {
+    position: relative;
     border: 1px solid #000000;
     border-radius: 20px;
     padding: 12px;
@@ -122,6 +146,22 @@ h1, p {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
+.card-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 4px;
+    pointer-events: none;
+    user-select: none;
+}
+
+.badge-not-started { background-color: #e2e8f0; color: #4a5568; }
+.badge-in-progress { background-color: #fefcbf; color: #975a16; }
+.badge-finished     { background-color: #c6f6d5; color: #22543d; }
+.badge-no-info      { background-color: #edf2f7; color: #718096; }
 .club-card:hover {
     transform: translateY(-3px);
 }
