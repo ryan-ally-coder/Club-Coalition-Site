@@ -303,18 +303,6 @@ const CLUBS_DATA = {
     { day: 5, time: "7:40 PM" }  // Friday
     ]
   },
-  "Eco-team": {
-    id: "service",
-    name: "Eco-team",
-    supervisor: "N/A",
-    room: "N/A", // idk yet
-    classCode: "sports456",
-    description: "Eco-team for students of any grade.",
-    meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
-    ]
-  },
   "Year Book Club": {
     id: "arts",
     name: "Year Book Club",
@@ -544,18 +532,6 @@ const CLUBS_DATA = {
     id: "academic",
     name: "Skills Ontario",
     supervisor: "Lucko, Macintosh",
-    room: "N/A", // idk yet
-    classCode: "sports456",
-    description: "Students help prepare cookies.",
-    meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
-    ]
-  },
-  "Diversity Club": {
-    id: "service",
-    name: "Diversity Club",
-    supervisor: "N/A",
     room: "N/A", // idk yet
     classCode: "sports456",
     description: "Students help prepare cookies.",
