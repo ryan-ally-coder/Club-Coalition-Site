@@ -8,8 +8,8 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Basketball team for grade 9 and 10 girls.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Girls Sr. Basketball": {
@@ -20,32 +20,32 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Basketball team for grade 11 and 12 girls.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 4, time: "3:00 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Varsity Girls Field Hockey": {
     id: "sports",
     name: "Varsity Girls Field Hockey",
     supervisor: "Hamilton",
-    room: "Gym", // idk yet
-    classCode: "sports456",
+    room: "Outdoor Fields", // idk yet
+    classCode: "N/A",
     description: "Field hockey team for girls of any grade.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    { day: 1, time: "3:00 PM" }, // Tuesday
+    { day: 4, time: "3:00 PM" }  // Friday
     ]
   },
   "Varsity Boys Soccer": {
     id: "sports",
     name: "Varsity Boys Soccer",
     supervisor: "Landriault, Garvey, Consultant: Carr",
-    room: "Gym", // idk yet
-    classCode: "sports456",
-    description: "Soccer team for boys of any grade.",
+    room: "318 and the soccer field", // idk yet
+    classCode: "N/A",
+    description: "Soccer team for boys of any grade. The team finished 2nd place in the championship in November and qualified for CWOSSA in June 2027.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Boys Jr. Volleyball": {
@@ -80,8 +80,8 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Tennis team for students of any grade.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Cross Country": {
@@ -92,8 +92,8 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Cross country team for students of any grade.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Golf": {
@@ -112,11 +112,12 @@ const CLUBS_DATA = {
     id: "sports",
     name: "Girls Jr. Volleyball",
     supervisor: "MacGregor/Pinkney",
-    room: "Gym", // idk yet
-    classCode: "sports456",
-    description: "Volleyball team for grade 9 and 10 girls.",
+    room: "Gymnasium", // idk yet
+    classCode: "N/A",
+    description: "You must tryout and those successful compete for Westside in D4 and beyond!",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
+    { day: 2, time: "3:00 PM" },
+    { day: 3, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
     ]
   },
@@ -124,11 +125,12 @@ const CLUBS_DATA = {
     id: "sports",
     name: "Girls Sr. Volleyball",
     supervisor: "MacGregor/Pinkney",
-    room: "Gym", // idk yet
-    classCode: "sports456",
-    description: "Volleyball team for grade 11 and 12 girls.",
+    room: "Gymnasium", // idk yet
+    classCode: "N/A",
+    description: "You must tryout and those successful compete for Westside in D4 and beyond!",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
+    { day: 3, time: "3:00 PM" }, // Wednesday
     { day: 5, time: "7:40 PM" }  // Friday
     ]
   },
@@ -164,8 +166,14 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Basketball team for grade 11 and 12 boys.",
     meetings: [
+    { day: 1, time: "8:00 AM" },
+    { day: 1, time: "3:00 PM" }, // Tuesday
+    { day: 2, time: "8:00 AM" },
     { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    { day: 3, time: "8:00 AM" },
+    { day: 3, time: "3:00 PM" }, // Tuesday
+    { day: 4, time: "8:00 AM" },
+    { day: 4, time: "3:00 PM" }, // Tuesday
     ]
   },
   "Badminton": {
@@ -188,8 +196,8 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Soccer team for girls of all grades.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Varsity Girls Field Lacrosse": {
@@ -200,8 +208,8 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Field lacrosse team for girls of all grades.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Varsity Boys Field Lacrosse": {
@@ -212,8 +220,8 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Field lacrosse team for boys of all grades.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "Ultimate Frisbee": {
@@ -244,12 +252,12 @@ const CLUBS_DATA = {
     id: "sports",
     name: "Squash",
     supervisor: "Pinkney",
-    room: "Gym", // idk yet
-    classCode: "sports456",
-    description: "Squash team for students of any grade.",
+    room: "TBD", // idk yet
+    classCode: "N/A",
+    description: "Learn and play the game of squash using local community courts.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    {}, // Tuesday
+    {}  // Friday
     ]
   },
   "E-Sports": {
@@ -258,7 +266,7 @@ const CLUBS_DATA = {
     supervisor: "Gunn, Pinizzotto, Mackintosh",
     room: "325",
     classCode: "N/A",
-    description: "E-Sports team for students of any grade.",
+    description: "Ready to compete? Westside's Esports Program is entering its fourth year, and we're continuing to build on an incredible history of success! We have teams competing in Rocket League, Fortnite, Valorant, Marvel Rivals, Super Smash Bros., Overwatch, and even Minecraft. Westside is proud to hold provincial championship titles in Rocket League, Valorant, and Marvel Rivals! Students who join the Esports Program get access to our dedicated Esports Room and high-end gaming PCs. These are separate from, and significantly more powerful than, the computers available through the regular Video Games Club.",
     meetings: [
     { day: 1, time: "11:30 AM" }, // Monday
     { day: 2, time: "11:30 AM" }, // Tuesday
@@ -272,11 +280,14 @@ const CLUBS_DATA = {
     name: "Intramurals",
     supervisor: "Hamilton, Lawler",
     room: "Gym", // idk yet
-    classCode: "sports456",
-    description: "Intramurals for students of any grade.",
+    classCode: "N/A",
+    description: "Intramurals is an open gym open to any students who want to play basketball or volleyball at lunch!",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    { day: 1, time: "11:30 AM" }, // Monday
+    { day: 2, time: "11:30 AM" }, // Tuesday
+    { day: 3, time: "11:30 AM" }, // Wednesday
+    { day: 4, time: "11:30 AM" }, // Thursday
+    { day: 5, time: "11:30 AM" }, // Friday
     ]
   },
   "Fitness Club": {
@@ -287,8 +298,8 @@ const CLUBS_DATA = {
     classCode: "sports456",
     description: "Fitness club for students of any grade.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    { day: 2, time: "11:30 AM" }, // Monday
+    { day: 4, time: "11:30 AM" },
     ]
   },
   "Coffee House (Music)": {
@@ -306,13 +317,12 @@ const CLUBS_DATA = {
   "Year Book Club": {
     id: "arts",
     name: "Year Book Club",
-    supervisor: "N/A",
+    supervisor: "Mackintosh",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help create the yearbook by taking pictures.",
+    description: "Love photography or want to be part of capturing the memories that make Westside special? Join us every Tuesday at lunch for Yearbook Club! We plan our weekly coverage and work together to photograph school events, sports, student activities, and all the fun things happening around Westside. No experience is necessary! Students have access to Digital SLR cameras and computers to develop their photography skills and help create our school yearbook.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    { day: 2, time: "11:30 AM" }, // Tuesday
     ]
   },
   "Breakfast Club": {
@@ -413,12 +423,15 @@ const CLUBS_DATA = {
     id: "hobby",
     name: "Video Games Club",
     supervisor: "Mackintosh, Pinizzotto",
-    room: "N/A", // idk yet
-    classCode: "sports456",
-    description: "Students help prepare cookies.",
+    room: "300 / Green Room", // idk yet
+    classCode: "N/A",
+    description: "All students are welcome to drop in, play the games we have available, or bring their own consoles and games",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    { day: 1, time: "11:30 AM" },
+    { day: 2, time: "11:30 AM" }, 
+    { day: 3, time: "11:30 AM" },
+    { day: 2, time: "11:30 AM" },// Tuesday
+    { day: 5, time: "11:30 AM" }  // Friday
     ]
   },
   "Art Club": {
