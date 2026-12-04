@@ -366,7 +366,7 @@ const CLUBS_DATA = {
     supervisor: "Gunn",
     room: "325", // idk yet
     classCode: "N/A",
-    description: "swords, shields and dragons. Community story telling in a fantasy world! Players assume the role of heroes and the dice decide their journey!",
+    description: "Swords, Shields and Dragons. Community story telling in a fantasy world! Players assume the role of heroes and the dice decide their journey!",
     meetings: [
     { day: 4, time: "11:30 AM" }, // Thursday
     { day: 5, time: "11:30 AM" }  // Friday
@@ -485,12 +485,12 @@ const CLUBS_DATA = {
     id: "arts",
     name: "Drama",
     supervisor: "Cargo-Froome",
-    room: "N/A", // idk yet
+    room: "Theatre", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "Drama Club gives students the opportunity to explore all aspects of theatre, including acting, directing, set design, lighting, and sound. Throughout the year, students work together on productions, compete in a winter drama festival, and host our own spring festival at Westside.",
     meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
+    { day: 1, time: "3:00 PM" }, // Tuesday
+    { day: 3, time: "7:30 AM" }  // Friday
     ]
   },
   "Chess Club": {
