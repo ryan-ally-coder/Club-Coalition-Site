@@ -354,7 +354,7 @@ const CLUBS_DATA = {
     supervisor: "Llyod",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "A Learning Commons club brings students together in the school library or media hub to read, study, collaborate on projects, and build research or digital media skills. Members often help organize book displays, host reading circles, or run peer-support and creative workshops in an open, welcoming space.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
@@ -378,22 +378,10 @@ const CLUBS_DATA = {
     supervisor: "Gunn",
     room: "325", // idk yet
     classCode: "N/A",
-    description: "Students help prepare cookies.",
+    description: "A Magic: The Gathering club gathers students to build decks, trade cards, and play strategy card matches across formats like Commander, Standard, or casual multiplayer pods. Members also share deck-building tips, run draft nights or friendly tournaments, and welcome newcomers learning the rules.",
     meetings: [
     { day: 4, time: "11:30 AM" }, // Thursday
     { day: 5, time: "11:30 AM" }  // Friday
-    ]
-  },
-  "GSA": {
-    id: "service",
-    name: "GSA",
-    supervisor: "N/A",
-    room: "N/A", // idk yet
-    classCode: "sports456",
-    description: "Students help prepare cookies.",
-    meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
     ]
   },
   "Link Crew": {
@@ -402,7 +390,7 @@ const CLUBS_DATA = {
     supervisor: "Power, Lloyd, Will, Clement",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "Link Crew pairs trained upperclassmen mentors with incoming Grade 9 or freshman students to help them adjust academically and socially to high school. Leaders run orientation days, check in with small mentee groups, and host social or school-spirit events throughout the year to build a welcoming school climate.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
@@ -434,25 +422,13 @@ const CLUBS_DATA = {
     { day: 5, time: "11:30 AM" }  // Friday
     ]
   },
-  "Art Club": {
-    id: "arts",
-    name: "Art Club",
-    supervisor: "N/A",
-    room: "N/A", // idk yet
-    classCode: "sports456",
-    description: "Students help prepare cookies.",
-    meetings: [
-    { day: 2, time: "3:00 PM" }, // Tuesday
-    { day: 5, time: "7:40 PM" }  // Friday
-    ]
-  },
   "Band/Honour Band": {
     id: "arts",
     name: "Band/Honour Band",
     supervisor: "Bibby",
     room: "Music Room",
     classCode: "N/A",
-    description: "Students help prepare cookies.",
+    description: "Band and Honour Band unite student musicians to rehearse, perform, and advance their instrumental technique across concert repertoire, school events, and regional or festival ensembles. While school band builds ensemble skills and regular performances for members, Honour Band brings together selected standouts from multiple schools or districts for intensive rehearsals and showcase concerts.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
@@ -464,7 +440,7 @@ const CLUBS_DATA = {
     supervisor: "Bibby",
     room: "Music Room",
     classCode: "N/A",
-    description: "Students help prepare cookies.",
+    description: "Concert Band brings student woodwind, brass, and percussion players together to rehearse and perform arranged wind repertoire, marches, and classical or contemporary pieces for school assemblies, seasonal concerts, and music festivals. Members develop tone, rhythm, balance, and sight-reading skills as a full ensemble while preparing for formal performances throughout the school year.",
     meetings: [
     { day: 4, time: "3:00 PM" }, // Thursday
     ]
@@ -475,7 +451,7 @@ const CLUBS_DATA = {
     supervisor: "Bibby",
     room: "Music Room",
     classCode: "N/A",
-    description: "Students help prepare cookies.",
+    description: "Jazz Band brings student musicians together—typically saxophones, trumpets, trombones, and a rhythm section of piano, guitar, bass, and drums—to rehearse and perform swing, funk, Latin, blues, and ballad arrangements. Members learn jazz phrasing, syncopation, ensemble interplay, and improvisation while performing at concerts, community events, and festivals.",
     meetings: [
     { day: 2, time: "11:40 AM" }, // Tuesday
     { day: 4, time: "11:40 AM" }, // Thursday
@@ -499,7 +475,7 @@ const CLUBS_DATA = {
     supervisor: "Heaslip",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "Chess Club gives students of all skill levels a place to learn rules, practice tactics, and play friendly or competitive games against peers. Members often analyze openings and endgames, solve puzzle challenges, or run club ladders and school tournaments in a welcoming space.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
@@ -511,7 +487,7 @@ const CLUBS_DATA = {
     supervisor: "Pinizzotto",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "Robotics Club brings students together to design, build, wire, and program robots for hands-on challenges, school showcases, or regional and international competitions. Members split into mechanical, electronics, and coding roles—assembling drivetrains and mechanisms, routing sensors and wiring, and testing autonomous or driver-controlled code on workbenches.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
@@ -523,7 +499,7 @@ const CLUBS_DATA = {
     supervisor: "Starrett",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "DECA prepares students for careers in marketing, finance, hospitality, management, and entrepreneurship through role-play case studies, written business projects, conferences, and competitive events. Members practice analyzing business scenarios, pitching solutions, and taking industry-aligned exams to build real-world leadership and communication skills.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
@@ -532,10 +508,10 @@ const CLUBS_DATA = {
   "HOSA": {
     id: "academic",
     name: "HOSA",
-    supervisor: "Zooey",
+    supervisor: "Zuj",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "HOSA—Future Health Professionals is a student organization for middle school, high school, and collegiate members exploring health and biomedical careers through leadership development, community service, and competitive events. Participants practice clinical and emergency procedures, take health science exams, and present research or public health projects at regional, provincial/state, and international conferences.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
@@ -547,7 +523,7 @@ const CLUBS_DATA = {
     supervisor: "Lucko, Macintosh",
     room: "N/A", // idk yet
     classCode: "sports456",
-    description: "Students help prepare cookies.",
+    description: "Skills Ontario promotes skilled trades and technology pathways for Ontario students through hands-on competitions, career exploration showcases, workshops, and conferences. Students train and compete across areas like carpentry, welding, machining, robotics, culinary arts, and digital media, with top medalists advancing toward national and international Skills events.",
     meetings: [
     { day: 2, time: "3:00 PM" }, // Tuesday
     { day: 5, time: "7:40 PM" }  // Friday
